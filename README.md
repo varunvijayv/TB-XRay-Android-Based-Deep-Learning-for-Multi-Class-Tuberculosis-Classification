@@ -1,25 +1,25 @@
 # TB-XRay: Android-Based Deep Learning for Multi-Class Tuberculosis Classification
 
-An Android application that uses a deep learning model to classify chest X-ray images into three categories: **Healthy**, **Sick (Non-TB)**, and **Tuberculosis (TB)**.
+An Android application that uses deep learning to classify chest X-ray images into three categories: **Healthy**, **Sick (Non-TB)**, and **Tuberculosis (TB)**.
 
 The application integrates a ResNet-18 model converted to ONNX format, enabling on-device image classification through ONNX Runtime without requiring a remote inference server.
 
 ## Features
 
-- **Three-Class Classification:** Identifies Healthy, Sick (Non-TB), and Tuberculosis cases.
+- **Three-Class Classification:** Classifies chest X-ray images into Healthy, Sick (Non-TB), and Tuberculosis.
 - **On-Device Inference:** Performs predictions locally using ONNX Runtime.
-- **Image Selection:** Select chest X-ray images directly from the device gallery.
-- **Android Interface:** Built using Kotlin and Jetpack Compose.
+- **Image Selection:** Select chest X-ray images from the device gallery.
+- **Android Interface:** Developed using Kotlin and Jetpack Compose.
 - **Offline Prediction:** No internet connection is required for model inference.
 
 ## System Architecture
 
 ![TB-XRay System Architecture](Documentation/Architecture_Diagram.png)
 
-The application follows a straightforward workflow:
+The application follows this workflow:
 
 1. The user selects a chest X-ray image.
-2. The image is processed for model input.
+2. The image is preprocessed for model input.
 3. The ResNet-18 model performs inference through ONNX Runtime.
 4. The application displays the predicted classification.
 
@@ -42,7 +42,7 @@ TB-XRay/
 │
 ├── Documentation/
 │   ├── requirements.txt
-│   ├── An Intelligent Deep Learning Framework for Multi-Class Tuberculosis.pdf
+│   ├── TB-XRay-Android-Based-Deep-Learning-for-Multi-Class-Tuberculosis-Classification.pdf
 │   └── Architecture_Diagram.png
 │
 ├── Notebooks/
@@ -60,17 +60,18 @@ TB-XRay/
 
 ## Download Android Application
 
-The Android application is distributed through GitHub Releases.
+The Android application is available through GitHub Releases.
 
-**[Download TB-XRay Android Application (APK) - v1.0.0](REPLACE_WITH_YOUR_GITHUB_RELEASE_URL)**
+**[Download TB-XRay Android Application (APK) - v1.0.0](https://github.com/varunvijayv/TB-XRay-Android-Based-Deep-Learning-for-Multi-Class-Tuberculosis-Classification/releases/tag/v1.0.0)**
 
-### Installation
+### Installation Instructions
 
-1. Download the APK from the Releases section.
-2. Open the downloaded APK on your Android device.
-3. Allow installation from the relevant source if Android requests permission.
-4. Complete the installation and launch TB-XRay.
-5. Select a chest X-ray image to obtain the classification result.
+1. Open the GitHub Release link above.
+2. Download the APK asset.
+3. Open the downloaded APK on your Android device.
+4. Allow installation from the relevant source if Android requests permission.
+5. Install and launch TB-XRay.
+6. Select a chest X-ray image to obtain the classification result.
 
 ## Research Paper
 
@@ -78,7 +79,7 @@ For detailed information about the dataset, preprocessing methodology, model dev
 
 **An Intelligent Deep Learning Framework for Multi-Class Tuberculosis Classification Using Chest X-ray Images**
 
-[Read the Research Paper](Documentation/An%20Intelligent%20Deep%20Learning%20Framework%20for%20Multi-Class%20Tuberculosis.pdf)
+[Read or View the Research Paper (PDF)](Documentation/TB-XRay-Android-Based-Deep-Learning-for-Multi-Class-Tuberculosis-Classification.pdf)
 
 ## Disclaimer
 
@@ -88,9 +89,5 @@ TB-XRay is an academic research prototype developed for educational and experime
 
 **Varun Vijay V.**
 
-Integrated M.Tech in Software Engineering  
-Vellore Institute of Technology (VIT), Vellore
 
 ---
-
-*Developed as an academic research project on deep learning-based tuberculosis classification using chest X-ray images.*
